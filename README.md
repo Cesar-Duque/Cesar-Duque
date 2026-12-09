@@ -60,6 +60,11 @@ I develop private software projects across full-stack web development, productiv
   <img src="assets/contribution-map.svg" width="100%" alt="Isometric GitHub contribution calendar and activity over the last 31 days" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Cesar-Duque&show_icons=true&hide_border=true&theme=tokyonight" height="170" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cesar-Duque&layout=compact&hide_border=true&theme=tokyonight" height="170" alt="Top languages" />
+</p>
+
 [View contributions on GitHub](https://github.com/Cesar-Duque)
 
 ## Experience / Experiência
@@ -78,3 +83,5 @@ Experiência em desenvolvimento web, análise de dados e infraestrutura de TI, a
 ## Connect / Contato
 
 [LinkedIn](https://www.linkedin.com/in/cesar-duque-leal-silva/) · [Portfólio](https://cesar-duque.github.io/portfolio/)
+<!-- Opcional: adicione um e-mail de contato ou "Disponível para: ..." -->
+
