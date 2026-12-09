@@ -21,12 +21,14 @@ jobs:
       - name: Generate contribution map
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/generate_contributions.py
+        run: |
+          python3 scripts/generate_contributions.py
+          python3 scripts/generate_profile_svgs.py
       - name: Commit updated SVG
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/contribution-map.svg
+          git add assets/contribution-map.svg assets/stats.svg assets/languages.svg assets/skills.svg
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh contribution landscape"
             git pull --rebase origin main
