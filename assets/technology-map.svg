@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="305" viewBox="0 0 900 305" role="img" aria-labelledby="title desc"><title id="title">Technology map</title><desc id="desc">Application, data and AI development technologies connected around the software engineering core.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10192a"/><stop offset="1" stop-color="#090e18"/></linearGradient>
+ <linearGradient id="beam"><stop stop-color="#64e8d9"/><stop offset="1" stop-color="#a79bff"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7799b5" stroke-opacity=".09"/></pattern>
+ <radialGradient id="halo"><stop stop-color="#5fe7d6" stop-opacity=".17"/><stop offset="1" stop-color="#5fe7d6" stop-opacity="0"/></radialGradient>
+</defs><style>text{font-family:Segoe UI,Arial,sans-serif}.mono{font-family:Consolas,monospace}@media(prefers-reduced-motion:reduce){.motion{display:none}}</style><rect x="1" y="1" width="898" height="303" rx="22" fill="url(#bg)" stroke="#2b3f55"/><rect x="2" y="2" width="896" height="301" rx="21" fill="url(#grid)"/>
+<text x="32" y="44" font-size="25" font-weight="600" fill="#ecf5ff">Technology map</text>
+<text x="32" y="66" class="mono" font-size="12" fill="#93acc5">Development tools and areas of focus</text>
+<g fill="none" stroke="#3d657c" stroke-width="1.3"><path d="M222 141H327L380 167H520L573 141H680"/><path d="M222 228H327L380 207H520L573 228H680"/></g>
+<g class="motion" fill="#7de8dc">
+ <circle r="4"><animateMotion dur="4s" repeatCount="indefinite" path="M222 141H327L380 167H520L573 141H680"/></circle>
+ <circle r="4" fill="#b1a5ff"><animateMotion dur="5s" repeatCount="indefinite" path="M680 228H573L520 207H380L327 228H222"/></circle>
+</g>
+<g stroke="#589e9d" stroke-width="1.3" fill="#102b32"><path d="M410 123H490L530 163V211L490 251H410L370 211V163Z"/></g>
+<text x="450" y="182" text-anchor="middle" font-size="20" font-weight="700" fill="#e5fff8">SOFTWARE</text><text x="450" y="204" text-anchor="middle" class="mono" font-size="12" fill="#8fd7cf">ENGINEERING</text>
+<g transform="translate(32 94)"><rect width="190" height="86" rx="12" fill="#141e31" stroke="#5c75aa"/><text x="16" y="25" class="mono" font-size="12" fill="#9fb9ff">01 / BACKEND</text><text x="16" y="50" font-size="21" fill="#f0f4ff">PHP · Laravel</text><text x="16" y="70" font-size="13" fill="#91a9c2">Application development</text></g>
+<g transform="translate(32 190)"><rect width="190" height="86" rx="12" fill="#141e31" stroke="#5c75aa"/><text x="16" y="25" class="mono" font-size="12" fill="#9fb9ff">02 / FRONTEND</text><text x="16" y="50" font-size="19" fill="#f0f4ff">React · TypeScript</text><text x="16" y="70" font-size="13" fill="#91a9c2">Web interfaces</text></g>
+<g transform="translate(680 94)"><rect width="188" height="86" rx="12" fill="#142932" stroke="#4f9997"/><text x="16" y="25" class="mono" font-size="12" fill="#83e5d9">03 / DATA</text><text x="16" y="50" font-size="20" fill="#f0f4ff">SQL · MySQL</text><text x="16" y="70" font-size="12" fill="#a2c6cb">PostgreSQL · Looker</text></g>
+<g transform="translate(680 190)"><rect width="188" height="86" rx="12" fill="#251e37" stroke="#8874bd"/><text x="16" y="25" class="mono" font-size="12" fill="#b8acff">04 / AI</text><text x="16" y="50" font-size="20" fill="#f0f4ff">LLMs · RAG</text><text x="16" y="70" font-size="13" fill="#beb2d9">Semantic search</text></g>
+</svg>
