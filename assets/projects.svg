@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img">
+<title>Selected projects</title><desc>Portfolio, task manager and BookCatalog API.</desc>
+<rect x="1" y="1" width="898" height="228" rx="22" fill="#10192a" stroke="#2b3f55"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<g transform="translate(20 20)">
+ <rect width="274" height="190" rx="12" fill="#151e2e" stroke="#465f80"/>
+ <g transform="translate(137 74)" stroke="#a99dfa" fill="none" stroke-width="1.6">
+  <path d="M0 -39L43 -18V20L0 41L-43 20V-18Z M0 -39V0L43 20 M0 0L-43 20 M0 0V41"/>
+  <circle r="51" stroke-dasharray="2 6" opacity=".5"/>
+  <circle cx="0" cy="-51" r="3.5" fill="#a99dfa" stroke="none"/>
+ </g>
+ <text x="16" y="142" fill="#edf5ff" font-size="19" font-weight="600">Portfolio</text>
+ <text x="16" y="166" fill="#b0a5ee" font-size="12">React · TypeScript · Three.js</text>
+</g>
+<g transform="translate(313 20)">
+ <rect width="274" height="190" rx="12" fill="#162a32" stroke="#447b7b"/>
+ <g transform="translate(83 32)" stroke="#64e8d9" stroke-width="1.5" fill="#203b42">
+  <rect width="108" height="83" rx="7"/><path d="M0 20H108M37 20V83M72 20V83" fill="none"/>
+  <rect x="8" y="32" width="20" height="16" rx="3"/><rect x="45" y="32" width="20" height="27" rx="3"/><rect x="80" y="32" width="20" height="13" rx="3"/><rect x="8" y="56" width="20" height="17" rx="3"/>
+  <circle cx="12" cy="10" r="2.5" fill="#64e8d9"/>
+ </g>
+ <text x="16" y="142" fill="#edf5ff" font-size="19" font-weight="600">Task manager</text>
+ <text x="16" y="166" fill="#81d9cf" font-size="12">PHP · Laravel</text>
+</g>
+<g transform="translate(606 20)">
+ <rect width="274" height="190" rx="12" fill="#1e2036" stroke="#695c93"/>
+ <g transform="translate(137 72)" stroke="#b1a4ff" stroke-width="1.5" fill="#2d2c4c">
+  <path d="M-45 -26L-8 -34L0 -28L8 -34L45 -26V29L8 22L0 29L-8 22L-45 29Z M0 -28V29"/>
+  <path d="M-35 -13L-10 -19M-35 0L-10 -6M-35 13L-10 7M10 -19L35 -13M10 -6L35 0M10 7L35 13" fill="none"/>
+  <circle r="49" stroke-dasharray="2 6" fill="none" opacity=".5"/>
+ </g>
+ <text x="16" y="142" fill="#edf5ff" font-size="19" font-weight="600">BookCatalog API</text>
+ <text x="16" y="166" fill="#b8acff" font-size="12">ASP.NET Core · C# · SQL Server</text>
+</g></g></svg>
