@@ -108,14 +108,12 @@ Angular · C# · ASP.NET Core · Dapper · SQL Server · PostgreSQL · Node.js �
 <p align="center">
   <a href="#experience"><img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" /></a>
   <a href="#experience"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
-  <a href="#experience"><img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" /></a>
-  <a href="#experience"><img src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET" /></a>
+  <a href="#experience"><img src="https://img.shields.io/badge/ASP.NET%20(C%23)-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET (C#)" /></a>
 </p>
 
 <p align="center"><b>Dados</b></p>
 <p align="center">
   <a href="#experience"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /></a>
-  <a href="#experience"><img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=&logoColor=white" alt="SQL" /></a>
   <a href="#experience"><img src="https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white" alt="Looker" /></a>
   <a href="#experience"><img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" alt="DBeaver" /></a>
 </p>
