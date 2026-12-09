@@ -99,14 +99,14 @@ def languages_svg(own):
 
 LANES = [
     ("Front-end", ["React", "TypeScript", "Vue"]),
-    ("Back-end", ["PHP", "Laravel", "MySQL", "Docker"]),
+    ("Back-end", ["PHP", "Laravel", "MySQL", "Docker", "DataGrip"]),
     ("IA & dados", ["Python", "LLMs", "RAG", "Claude"]),
 ]
 
 
 def flow_svg():
     """Animated pipelines: a pulse travels along each link, staggered per node."""
-    NW, NH, GAP, X0 = 140, 44, 56, 60
+    NW, NH, GAP, X0 = 128, 44, 40, 50
     parts = []
     for li, (label, nodes) in enumerate(LANES):
         y = 56 + li * 92

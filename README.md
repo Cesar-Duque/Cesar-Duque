@@ -81,9 +81,8 @@ Angular · C# · ASP.NET Core · Dapper · SQL Server · PostgreSQL · Node.js �
 <p align="center">
   <a href="#experience"><img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" /></a>
   <a href="#experience"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
-  <a href="#experience"><img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" /></a>
+  <a href="#experience"><img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" /></a>
   <a href="#experience"><img src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET" /></a>
-  <a href="#experience"><img src="https://img.shields.io/badge/REST%20APIs-2B6F77?style=for-the-badge&logo=&logoColor=white" alt="REST APIs" /></a>
 </p>
 
 <p align="center"><b>Dados</b></p>
