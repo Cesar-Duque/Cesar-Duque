@@ -71,7 +71,7 @@ Angular · C# · ASP.NET Core · Dapper · SQL Server · PostgreSQL · Node.js �
   <p>Tools for AI-assisted development: task delegation, code review and project verification.</p>
   <p>
     <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-    <img src="https://img.shields.io/badge/AI%20agents-64e8d9?style=flat-square&logo=&logoColor=10192a" alt="AI%20agents" />
+    <img src="https://img.shields.io/badge/AI%20agents-64e8d9?style=flat-square&logo=&logoColor=10192a" alt="AI agents" />
   </p>
 </td>
 </tr>
