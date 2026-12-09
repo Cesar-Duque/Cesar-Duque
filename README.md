@@ -26,7 +26,7 @@ Bacharel em Sistemas de Informação · Pós-graduado em Inteligência Analític
 ## Stack
 
 <p align="center">
-  <img src="assets/stack-flow.svg" width="100%" alt="Current stack flow: React, TypeScript, Vue; PHP, Laravel, MySQL, Docker; Python, LLMs, RAG, Claude" />
+  <img src="assets/stack-layers.svg" width="100%" alt="Current stack in layers: front-end React, TypeScript and Vue; back-end Laravel, PHP, MySQL, Docker and DataGrip; AI and data Python, LLMs, RAG and Claude" />
 </p>
 
 **Dev toolkit:** Claude · Codex · TRAE · GitHub · DataGrip · DBeaver

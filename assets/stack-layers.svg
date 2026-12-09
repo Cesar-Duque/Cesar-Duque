@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="288" viewBox="0 0 900 288" role="img" aria-label="Stack atual em camadas"><style>
+    text { font-family: 'Segoe UI', Arial, sans-serif; fill: #e6fbf8; }
+    .muted { fill: #8ea3b8; font-size: 13px; }
+    .big { font-size: 30px; font-weight: 700; }
+    .card { opacity: 0; animation: rise .7s ease-out forwards; }
+    .bar { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow 1s ease-out forwards; }
+    .tile { opacity: 0; animation: pop .5s ease-out forwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    @keyframes grow { to { transform: scaleX(1); } }
+    @keyframes pop { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; transform: none !important; } }
+    </style><rect width="900" height="288" rx="18" fill="#10192a" stroke="#2b3f55"/><g class="tile" style="animation-delay:0.00s"><polygon points="170,40 730,40 790,92 230,92" fill="#64e8d9" fill-opacity=".16" stroke="#64e8d9"/><text x="450" y="62" text-anchor="middle" font-size="16" font-weight="600">Front-end</text><text x="450" y="82" text-anchor="middle" font-size="14" fill="#8ea3b8">React · TypeScript · Vue</text></g><g class="tile" style="animation-delay:0.15s"><polygon points="190,118 710,118 770,170 250,170" fill="#a99dfa" fill-opacity=".16" stroke="#a99dfa"/><text x="450" y="140" text-anchor="middle" font-size="16" font-weight="600">Back-end</text><text x="450" y="160" text-anchor="middle" font-size="14" fill="#8ea3b8">Laravel · PHP · MySQL · Docker · DataGrip</text></g><g class="tile" style="animation-delay:0.30s"><polygon points="210,196 690,196 750,248 270,248" fill="#ffd166" fill-opacity=".16" stroke="#ffd166"/><text x="450" y="218" text-anchor="middle" font-size="16" font-weight="600">IA &amp; dados</text><text x="450" y="238" text-anchor="middle" font-size="14" fill="#8ea3b8">Python · LLMs · RAG · Claude</text></g></svg>

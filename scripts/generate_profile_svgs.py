@@ -97,36 +97,25 @@ def languages_svg(own):
     return wrap(900, 60 + 34 * len(top), "Linguagens mais usadas", "".join(rows))
 
 
-LANES = [
-    ("Front-end", ["React", "TypeScript", "Vue"]),
-    ("Back-end", ["PHP", "Laravel", "MySQL", "Docker", "DataGrip"]),
-    ("IA & dados", ["Python", "LLMs", "RAG", "Claude"]),
+LAYERS = [
+    ("Front-end", "React · TypeScript · Vue", "#64e8d9"),
+    ("Back-end", "Laravel · PHP · MySQL · Docker · DataGrip", "#a99dfa"),
+    ("IA & dados", "Python · LLMs · RAG · Claude", "#ffd166"),
 ]
 
 
-def flow_svg():
-    """Animated pipelines: a pulse travels along each link, staggered per node."""
-    NW, NH, GAP, X0 = 128, 44, 40, 50
+def layers_svg():
+    """Three stacked bands, top to bottom: interface, application, data and AI."""
     parts = []
-    for li, (label, nodes) in enumerate(LANES):
-        y = 56 + li * 92
-        parts.append(f'<text x="{X0}" y="{y - 14}" class="muted" font-size="12" letter-spacing="2">{escape(label.upper())}</text>')
-        for ni, name in enumerate(nodes):
-            x = X0 + ni * (NW + GAP)
-            color = ACCENTS[(li * 4 + ni) % len(ACCENTS)]
-            parts.append(
-                f'<g class="tile" style="animation-delay:{(li * 4 + ni) * 0.08:.2f}s">'
-                f'<rect x="{x}" y="{y}" width="{NW}" height="{NH}" rx="12" fill="{CARD}" stroke="{color}" stroke-opacity=".6"/>'
-                f'<text x="{x + NW / 2}" y="{y + 27}" text-anchor="middle" font-size="14">{escape(name)}</text></g>')
-            if ni < len(nodes) - 1:
-                x1, x2, yc = x + NW, x + NW + GAP, y + NH / 2
-                path = f"M{x1} {yc} L{x2} {yc}"
-                parts.append(f'<path d="{path}" stroke="{LINE}" stroke-width="2"/>')
-                parts.append(
-                    f'<circle r="4" fill="{color}"><animateMotion dur="2.4s" repeatCount="indefinite" '
-                    f'begin="{ni * 0.8 + li * 0.3:.1f}s" path="{path}"/></circle>')
-    height = 56 + (len(LANES) - 1) * 92 + NH + 28
-    return wrap(900, height, "Stack atual em fluxo", "".join(parts))
+    for i, (label, items, color) in enumerate(LAYERS):
+        y = 40 + i * 78
+        parts.append(
+            f'<g class="tile" style="animation-delay:{i * 0.15:.2f}s">'
+            f'<polygon points="{170 + 20 * i},{y} {730 - 20 * i},{y} {790 - 20 * i},{y + 52} {230 + 20 * i},{y + 52}" '
+            f'fill="{color}" fill-opacity=".16" stroke="{color}"/>'
+            f'<text x="450" y="{y + 22}" text-anchor="middle" font-size="16" font-weight="600">{escape(label)}</text>'
+            f'<text x="450" y="{y + 42}" text-anchor="middle" font-size="14" fill="{MUTED}">{escape(items)}</text></g>')
+    return wrap(900, 40 + (len(LAYERS) - 1) * 78 + 52 + 40, "Stack atual em camadas", "".join(parts))
 
 
 def main():
@@ -134,7 +123,7 @@ def main():
     stats, own = fetch_stats()
     (ASSETS / "stats.svg").write_text(stats_svg(stats), encoding="utf-8")
     (ASSETS / "languages.svg").write_text(languages_svg(own), encoding="utf-8")
-    (ASSETS / "stack-flow.svg").write_text(flow_svg(), encoding="utf-8")
+    (ASSETS / "stack-layers.svg").write_text(layers_svg(), encoding="utf-8")
 
 
 if __name__ == "__main__":
