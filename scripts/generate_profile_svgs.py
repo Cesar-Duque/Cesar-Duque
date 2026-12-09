@@ -15,9 +15,6 @@ ASSETS = Path("assets")
 BG, CARD, LINE = "#10192a", "#16233a", "#2b3f55"
 TEXT, MUTED = "#e6fbf8", "#8ea3b8"
 ACCENTS = ["#64e8d9", "#a79bff", "#5bc5b7", "#f4b860", "#ff7a9c", "#7fb4ff", "#9be38b", "#ffd166"]
-TECH = ["Laravel", "PHP", "React", "TypeScript", "Vue", "MySQL", "Docker", "Claude",
-        "LLMs", "RAG", "Python", "Git"]
-
 
 def api(path, body=None):
     req = Request(
@@ -100,21 +97,36 @@ def languages_svg(own):
     return wrap(900, 60 + 34 * len(top), "Linguagens mais usadas", "".join(rows))
 
 
-def skills_svg():
-    tiles = []
-    cols, tw, th, gap = 6, 136, 40, 10
-    left = (900 - (cols * tw + (cols - 1) * gap)) / 2
-    for i, name in enumerate(TECH):
-        x = left + (i % cols) * (tw + gap)
-        y = 20 + (i // cols) * (th + gap)
-        color = ACCENTS[i % len(ACCENTS)]
-        tiles.append(
-            f'<g class="tile" style="animation-delay:{i * 0.05:.2f}s">'
-            f'<rect x="{x}" y="{y}" width="{tw}" height="{th}" rx="20" fill="{CARD}" stroke="{color}" stroke-opacity=".5"/>'
-            f'<text x="{x + tw / 2}" y="{y + 25}" text-anchor="middle" font-size="13">{escape(name)}</text></g>')
-    rows = -(-len(TECH) // cols)
-    height = 40 + rows * (th + gap)
-    return wrap(900, height, "Tecnologias", "".join(tiles))
+LANES = [
+    ("Front-end", ["React", "TypeScript", "Vue"]),
+    ("Back-end", ["PHP", "Laravel", "MySQL", "Docker"]),
+    ("IA & dados", ["Python", "LLMs", "RAG", "Claude"]),
+]
+
+
+def flow_svg():
+    """Animated pipelines: a pulse travels along each link, staggered per node."""
+    NW, NH, GAP, X0 = 140, 44, 56, 60
+    parts = []
+    for li, (label, nodes) in enumerate(LANES):
+        y = 56 + li * 92
+        parts.append(f'<text x="{X0}" y="{y - 14}" class="muted" font-size="12" letter-spacing="2">{escape(label.upper())}</text>')
+        for ni, name in enumerate(nodes):
+            x = X0 + ni * (NW + GAP)
+            color = ACCENTS[(li * 4 + ni) % len(ACCENTS)]
+            parts.append(
+                f'<g class="tile" style="animation-delay:{(li * 4 + ni) * 0.08:.2f}s">'
+                f'<rect x="{x}" y="{y}" width="{NW}" height="{NH}" rx="12" fill="{CARD}" stroke="{color}" stroke-opacity=".6"/>'
+                f'<text x="{x + NW / 2}" y="{y + 27}" text-anchor="middle" font-size="14">{escape(name)}</text></g>')
+            if ni < len(nodes) - 1:
+                x1, x2, yc = x + NW, x + NW + GAP, y + NH / 2
+                path = f"M{x1} {yc} L{x2} {yc}"
+                parts.append(f'<path d="{path}" stroke="{LINE}" stroke-width="2"/>')
+                parts.append(
+                    f'<circle r="4" fill="{color}"><animateMotion dur="2.4s" repeatCount="indefinite" '
+                    f'begin="{ni * 0.8 + li * 0.3:.1f}s" path="{path}"/></circle>')
+    height = 56 + (len(LANES) - 1) * 92 + NH + 28
+    return wrap(900, height, "Stack atual em fluxo", "".join(parts))
 
 
 def main():
@@ -122,7 +134,7 @@ def main():
     stats, own = fetch_stats()
     (ASSETS / "stats.svg").write_text(stats_svg(stats), encoding="utf-8")
     (ASSETS / "languages.svg").write_text(languages_svg(own), encoding="utf-8")
-    (ASSETS / "skills.svg").write_text(skills_svg(), encoding="utf-8")
+    (ASSETS / "stack-flow.svg").write_text(flow_svg(), encoding="utf-8")
 
 
 if __name__ == "__main__":
