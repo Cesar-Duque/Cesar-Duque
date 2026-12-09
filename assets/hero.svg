@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="315" viewBox="0 0 900 315" role="img" aria-labelledby="title desc"><title id="title">Cesar Duque</title><desc id="desc">Software, data and artificial intelligence. Animated orbital geometry.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10192a"/><stop offset="1" stop-color="#090e18"/></linearGradient>
+ <linearGradient id="beam"><stop stop-color="#64e8d9"/><stop offset="1" stop-color="#a79bff"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7799b5" stroke-opacity=".09"/></pattern>
+ <radialGradient id="halo"><stop stop-color="#5fe7d6" stop-opacity=".17"/><stop offset="1" stop-color="#5fe7d6" stop-opacity="0"/></radialGradient>
+</defs><style>text{font-family:Segoe UI,Arial,sans-serif}.mono{font-family:Consolas,monospace}@media(prefers-reduced-motion:reduce){.motion{display:none}}</style><rect x="1" y="1" width="898" height="313" rx="22" fill="url(#bg)" stroke="#2b3f55"/><rect x="2" y="2" width="896" height="311" rx="21" fill="url(#grid)"/>
+<circle cx="703" cy="156" r="150" fill="url(#halo)"/>
+<path d="M22 44V22H44 M856 22H878V44 M22 271V293H44 M856 293H878V271" fill="none" stroke="#54798f" stroke-width="1.4"/>
+<text x="43" y="57" class="mono" font-size="14" fill="#72e6d8" letter-spacing="3">CESAR-DUQUE / GITHUB</text>
+<text x="43" y="134" font-size="66" font-weight="700" letter-spacing="-3" fill="#f2f6ff">Cesar Duque</text>
+<path d="M45 155H490" stroke="url(#beam)" stroke-width="2"/>
+<text x="45" y="187" font-size="21" fill="#c4d2e5">Software development · Data · AI</text>
+<text x="45" y="218" font-size="16" fill="#91a9c2">PHP / Laravel · React / TypeScript · LLMs / RAG</text>
+<g transform="translate(44 254)"><rect width="152" height="30" rx="15" fill="#172c36" stroke="#367b79"/><circle cx="16" cy="15" r="4" fill="#64e8d9"/><text x="29" y="20" class="mono" font-size="12" fill="#b8fff5">AI-first projects</text></g>
+<g fill="none" transform="translate(700 157)">
+ <circle r="112" stroke="#38566d" stroke-dasharray="2 8"/>
+ <circle r="89" stroke="#31526a"/>
+ <circle r="66" stroke="#334859" stroke-dasharray="4 9"/>
+ <path d="M0 -100L87 -50V50L0 100L-87 50V-50Z" stroke="#76e9db" stroke-opacity=".42"/>
+ <path d="M0 -66L57 -33V33L0 66L-57 33V-33Z M0 -66V0L57 33 M0 0L-57 33 M0 0V66" stroke="#a99dfa" stroke-width="1.5"/>
+ <path d="M0 -66L57 -33L0 0L-57 -33Z" fill="#ab9cff" fill-opacity=".13" stroke="none"/>
+ <path d="M-57 -33L0 0V66L-57 33Z" fill="#65eadb" fill-opacity=".12" stroke="none"/>
+ <path d="M57 -33L0 0V66L57 33Z" fill="#65eadb" fill-opacity=".05" stroke="none"/>
+ <circle r="4" fill="#d7fff8" stroke="none"/>
+ <g class="motion"><circle cy="-89" r="5" fill="#64e8d9" stroke="none"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="13s" repeatCount="indefinite"/></g>
+ <g class="motion"><circle cx="-112" r="4" fill="#a99dfa" stroke="none"/><animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="19s" repeatCount="indefinite"/></g>
+ <g class="motion"><circle r="66" stroke="#64e8d9" stroke-opacity=".4"><animate attributeName="r" values="66;82;66" dur="5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".4;.08;.4" dur="5s" repeatCount="indefinite"/></circle></g>
+</g>
+<g class="mono" font-size="12" fill="#879fb9"><text x="606" y="36">01 / SOFTWARE</text><text x="771" y="103">02 / DATA</text><text x="755" y="284">03 / AI</text></g>
+</svg>
