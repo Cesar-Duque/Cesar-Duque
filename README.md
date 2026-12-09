@@ -44,11 +44,38 @@ Angular · C# · ASP.NET Core · Dapper · SQL Server · PostgreSQL · Node.js �
   <img src="assets/projects.svg" width="100%" alt="Content platform with Laravel, React and TypeScript. Productivity app with Laravel, Vue and TypeScript. AI developer tooling with AI coding agents and Python." />
 </p>
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| **Content platform** | Full-stack platform for publishing educational content and interactive experiences. | `PHP` `Laravel` `React` `TypeScript` |
-| **Productivity app** | Task and workflow management with a modern web interface. | `PHP` `Laravel` `Vue` `TypeScript` |
-| **AI developer tooling** | Tools for AI-assisted development: task delegation, code review and project verification. | `AI agents` `Python` |
+<table align="center">
+<tr>
+<td width="33%" valign="top" align="center">
+  <h3>Content platform</h3>
+  <p>Full-stack platform for publishing educational content and interactive experiences.</p>
+  <p>
+    <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+    <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+    <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=000" alt="React" />
+    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  </p>
+</td>
+<td width="33%" valign="top" align="center">
+  <h3>Productivity app</h3>
+  <p>Task management and workflow organization with a modern web interface.</p>
+  <p>
+    <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+    <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+    <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=000" alt="Vue" />
+    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  </p>
+</td>
+<td width="33%" valign="top" align="center">
+  <h3>AI developer tooling</h3>
+  <p>Tools for AI-assisted development: task delegation, code review and project verification.</p>
+  <p>
+    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/AI%20agents-64e8d9?style=flat-square&logo=&logoColor=10192a" alt="AI%20agents" />
+  </p>
+</td>
+</tr>
+</table>
 
 <details>
 <summary>🇧🇷 Projetos em português</summary>
