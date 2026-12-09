@@ -1,41 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="215" viewBox="0 0 900 215" role="img">
-<title>Current development projects</title><desc>Logos Katholikos, Gestor de Tarefas AI, Code Engine and Claude Mods.</desc>
-<rect x="1" y="1" width="898" height="213" rx="22" fill="#10192a" stroke="#2b3f55"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img">
+<title>Current development projects</title><desc>Web content platform, productivity application, and AI developer tooling.</desc>
+<rect x="1" y="1" width="898" height="228" rx="22" fill="#10192a" stroke="#2b3f55"/>
 <g font-family="Segoe UI,Arial,sans-serif">
-<g transform="translate(16 16)">
-  <rect width="211" height="183" rx="12" fill="#151e2e" stroke="#465f80"/>
-  <g transform="translate(105.5 66)" stroke="#a99dfa" stroke-width="1.5" fill="#151e2e">
-    <circle r="49" stroke-dasharray="2 6" fill="none" opacity=".55"/>
-    <path d="M-35 -24L-5 -31L0 -26L5 -31L35 -24V25L5 18L0 25L-5 18L-35 25Z M0 -26V25"/><path d="M-27 -12L-8 -17M-27 0L-8 -5M-27 12L-8 7M8 -17L27 -12M8 -5L27 0M8 7L27 12" fill="none"/>
-  </g>
-  <text x="13" y="133" fill="#edf5ff" font-size="19" font-weight="600">Logos Katholikos</text>
-  <text x="13" y="157" fill="#a99dfa" font-size="11">Laravel · React · TypeScript</text>
+<g transform="translate(20 20)">
+ <rect width="274" height="190" rx="12" fill="#151e2e" stroke="#465f80"/>
+ <g transform="translate(137 72)" stroke="#a99dfa" stroke-width="1.5" fill="#272c46">
+  <path d="M-45 -26L-8 -34L0 -28L8 -34L45 -26V29L8 22L0 29L-8 22L-45 29Z M0 -28V29"/>
+  <path d="M-35 -13L-10 -19M-35 0L-10 -6M-35 13L-10 7M10 -19L35 -13M10 -6L35 0M10 7L35 13" fill="none"/>
+  <circle r="50" stroke-dasharray="2 6" fill="none" opacity=".5"/>
+ </g>
+ <text x="16" y="142" fill="#edf5ff" font-size="19" font-weight="600">Content platform</text>
+ <text x="16" y="166" fill="#b0a5ee" font-size="12">Laravel · React · TypeScript</text>
 </g>
-<g transform="translate(235 16)">
-  <rect width="211" height="183" rx="12" fill="#162a32" stroke="#447b7b"/>
-  <g transform="translate(105.5 66)" stroke="#64e8d9" stroke-width="1.5" fill="#162a32">
-    <circle r="49" stroke-dasharray="2 6" fill="none" opacity=".55"/>
-    <rect x="-43" y="-30" width="86" height="60" rx="6"/><path d="M-43 -15H43M-14 -15V30M15 -15V30" fill="none"/><rect x="-36" y="-7" width="15" height="12" rx="2"/><rect x="-7" y="-7" width="15" height="22" rx="2"/><rect x="22" y="-7" width="14" height="10" rx="2"/><rect x="-36" y="12" width="15" height="10" rx="2"/>
-  </g>
-  <text x="13" y="133" fill="#edf5ff" font-size="16" font-weight="600">Gestor de Tarefas AI</text>
-  <text x="13" y="157" fill="#64e8d9" font-size="11">Laravel · Vue · TypeScript</text>
+<g transform="translate(313 20)">
+ <rect width="274" height="190" rx="12" fill="#162a32" stroke="#447b7b"/>
+ <g transform="translate(83 32)" stroke="#64e8d9" stroke-width="1.5" fill="#203b42">
+  <rect width="108" height="83" rx="7"/><path d="M0 20H108M37 20V83M72 20V83" fill="none"/>
+  <rect x="8" y="32" width="20" height="16" rx="3"/><rect x="45" y="32" width="20" height="27" rx="3"/><rect x="80" y="32" width="20" height="13" rx="3"/><rect x="8" y="56" width="20" height="17" rx="3"/>
+  <circle cx="12" cy="10" r="2.5" fill="#64e8d9"/>
+ </g>
+ <text x="16" y="142" fill="#edf5ff" font-size="19" font-weight="600">Productivity app</text>
+ <text x="16" y="166" fill="#81d9cf" font-size="12">Laravel · Vue · TypeScript</text>
 </g>
-<g transform="translate(454 16)">
-  <rect width="211" height="183" rx="12" fill="#1e2036" stroke="#695c93"/>
-  <g transform="translate(105.5 66)" stroke="#b1a4ff" stroke-width="1.5" fill="#1e2036">
-    <circle r="49" stroke-dasharray="2 6" fill="none" opacity=".55"/>
-    <path d="M-34 -22L0 0L34 -22M-34 22L0 0L34 22M0 -34V34" fill="none"/><path d="M0 -17L15 -8V8L0 17L-15 8V-8Z"/><circle cx="-34" cy="-22" r="5"/><circle cx="34" cy="-22" r="5"/><circle cx="-34" cy="22" r="5"/><circle cx="34" cy="22" r="5"/><circle cy="-34" r="4"/><circle cy="34" r="4"/>
-  </g>
-  <text x="13" y="133" fill="#edf5ff" font-size="19" font-weight="600">Code Engine</text>
-  <text x="13" y="157" fill="#b1a4ff" font-size="11">AI agents · Python</text>
-</g>
-<g transform="translate(673 16)">
-  <rect width="211" height="183" rx="12" fill="#292330" stroke="#8b665e"/>
-  <g transform="translate(105.5 66)" stroke="#f0ad89" stroke-width="1.5" fill="#292330">
-    <circle r="49" stroke-dasharray="2 6" fill="none" opacity=".55"/>
-    <rect x="-39" y="-27" width="78" height="54" rx="7"/><path d="M-29 -15L-17 -5L-29 5M-10 6H8" fill="none" stroke-linecap="round"/><path d="M15 -14H28M15 -3H28M15 8H28" fill="none"/><circle cx="31" cy="-21" r="2" fill="#f0ad89"/>
-  </g>
-  <text x="13" y="133" fill="#edf5ff" font-size="19" font-weight="600">Claude Mods</text>
-  <text x="13" y="157" fill="#f0ad89" font-size="11">Claude Code · extensions</text>
-</g>
-</g></svg>
+<g transform="translate(606 20)">
+ <rect width="274" height="190" rx="12" fill="#1e2036" stroke="#695c93"/>
+ <g transform="translate(137 72)" stroke="#b1a4ff" stroke-width="1.5" fill="#2d2c4c">
+  <path d="M-46 -25L0 0L46 -25M-46 25L0 0L46 25M0 -42V42" fill="none"/>
+  <path d="M0 -19L16 -9V9L0 19L-16 9V-9Z" fill="#323857"/>
+  <circle cx="-46" cy="-25" r="6"/><circle cx="46" cy="-25" r="6"/><circle cx="-46" cy="25" r="6"/><circle cx="46" cy="25" r="6"/>
+  <circle cx="0" cy="-42" r="5"/><circle cx="0" cy="42" r="5"/>
+  <circle r="53" stroke-dasharray="2 6" fill="none" opacity=".45"/>
+ </g>
+ <text x="16" y="142" fill="#edf5ff" font-size="19" font-weight="600">AI developer tooling</text>
+ <text x="16" y="166" fill="#b8acff" font-size="12">AI coding agents · Python</text>
+</g></g></svg>
