@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
   <img src="https://img.shields.io/badge/TRAE-00D6A3?style=for-the-badge&logo=trae&logoColor=white" alt="TRAE" />
-  <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=codex&logoColor=white" alt="Codex" />
+  <img src="https://shields.io" alt="Codex" />
 </p>
 
 ---
