@@ -26,10 +26,17 @@ Bacharel em Sistemas de Informação · Pós-graduado em Inteligência Analític
 ## Stack
 
 <p align="center">
-  <img src="assets/skills.svg" width="100%" alt="Technology grid: Laravel, PHP, React, TypeScript, Vue, Angular, Node.js, Prisma, ASP.NET Core, C#, Dapper, PostgreSQL, MySQL, SQL Server, Python, RAG, LLMs, semantic search, Looker, Zabbix, Docker, Git" />
+  <img src="assets/skills.svg" width="100%" alt="Current stack: Laravel, PHP, React, TypeScript, Vue, MySQL, Docker, Claude, LLMs, RAG, Python, Git" />
 </p>
 
 **Dev toolkit:** Claude · Codex · TRAE · GitHub · DataGrip · DBeaver
+
+<details>
+<summary>Histórico / Earlier stack</summary>
+
+Angular · C# · ASP.NET Core · Dapper · SQL Server · PostgreSQL · Node.js · Prisma · Looker · Zabbix
+
+</details>
 
 ## Projects / Projetos
 
@@ -80,8 +87,3 @@ Bacharel em Sistemas de Informação · Pós-graduado em Inteligência Analític
 - **Infraestrutura de TI:** suporte técnico, redes, monitoramento e documentação técnica.
 
 </details>
-
-## Connect / Contato
-
-[LinkedIn](https://www.linkedin.com/in/cesar-duque-leal-silva/) · [Portfólio](https://cesar-duque.github.io/portfolio/)
-<!-- Opcional: adicione um e-mail de contato ou "Disponível para: ..." -->

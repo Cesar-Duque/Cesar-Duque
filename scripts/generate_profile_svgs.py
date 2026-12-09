@@ -15,9 +15,8 @@ ASSETS = Path("assets")
 BG, CARD, LINE = "#10192a", "#16233a", "#2b3f55"
 TEXT, MUTED = "#e6fbf8", "#8ea3b8"
 ACCENTS = ["#64e8d9", "#a79bff", "#5bc5b7", "#f4b860", "#ff7a9c", "#7fb4ff", "#9be38b", "#ffd166"]
-TECH = ["Laravel", "PHP", "React", "TypeScript", "Vue", "Angular", "Node.js", "Prisma",
-        "ASP.NET Core", "C#", "Dapper", "PostgreSQL", "MySQL", "SQL Server", "Python",
-        "RAG", "LLMs", "Semantic search", "Looker", "Zabbix", "Docker", "Git"]
+TECH = ["Laravel", "PHP", "React", "TypeScript", "Vue", "MySQL", "Docker", "Claude",
+        "LLMs", "RAG", "Python", "Git"]
 
 
 def api(path, body=None):
