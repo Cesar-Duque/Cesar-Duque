@@ -31,15 +31,28 @@ Bacharel em Sistemas de Informação · Pós-graduado em Inteligência Analític
 
 **Developer toolkit:** Claude · Codex · TRAE · GitHub · DataGrip · DBeaver
 
-## Selected projects / Projetos
+## Current work / Projetos em desenvolvimento
+
+I develop private software projects across full-stack web development, productivity and AI-assisted engineering.
 
 <p align="center">
-  <img src="assets/projects.svg" width="100%" alt="Portfolio: React, TypeScript and Three.js. Task manager: PHP and Laravel. BookCatalog API: ASP.NET Core, C# and SQL Server." />
+  <img src="assets/projects.svg" width="100%" alt="Content platform with Laravel, React and TypeScript. Productivity app with Laravel, Vue and TypeScript. AI developer tooling with AI coding agents and Python." />
 </p>
 
-| Portfolio | Task manager | BookCatalog API |
+| Project | What I work on | Technologies |
 | --- | --- | --- |
-| [View repository](https://github.com/Cesar-Duque/portfolio) | [View repository](https://github.com/Cesar-Duque/gestor-tarefas-laravel-react) | [View repository](https://github.com/Cesar-Duque/BookCatalog.API) |
+| Content platform | Full-stack web platform for publishing educational content and building interactive user experiences. | PHP · Laravel · React · TypeScript |
+| Productivity app | Task management and workflow organization, with a modern web interface. | PHP · Laravel · Vue · TypeScript |
+| AI developer tooling | Tools for AI-assisted software development, task delegation, code review and project verification. | AI coding agents · Python |
+
+<details>
+<summary>🇧🇷 Projetos em português</summary>
+
+- **Plataforma de conteúdo:** desenvolvimento full-stack para publicação de conteúdo educacional e experiências interativas. PHP, Laravel, React e TypeScript.
+- **Aplicação de produtividade:** gestão de tarefas e organização de fluxos de trabalho. PHP, Laravel, Vue e TypeScript.
+- **Ferramentas de desenvolvimento com IA:** ferramentas para desenvolvimento assistido por agentes, delegação de tarefas, revisão de código e verificação de projetos. Agentes de programação e Python.
+
+</details>
 
 ## Contribution activity / Atividade
 
