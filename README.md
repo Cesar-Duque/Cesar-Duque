@@ -106,24 +106,24 @@ Angular · C# · ASP.NET Core · Dapper · SQL Server · PostgreSQL · Node.js �
 
 <p align="center"><b>Web & APIs</b></p>
 <p align="center">
-  <a href="#experience"><img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" /></a>
-  <a href="#experience"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
-  <a href="#experience"><img src="https://img.shields.io/badge/ASP.NET%20(C%23)-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET (C#)" /></a>
+  <a href="#experience--experiência"><img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" /></a>
+  <a href="#experience--experiência"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
+  <a href="#experience--experiência"><img src="https://img.shields.io/badge/ASP.NET%20(C%23)-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET (C#)" /></a>
 </p>
 
 <p align="center"><b>Dados</b></p>
 <p align="center">
-  <a href="#experience"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /></a>
-  <a href="#experience"><img src="https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white" alt="Looker" /></a>
-  <a href="#experience"><img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" alt="DBeaver" /></a>
+  <a href="#experience--experiência"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /></a>
+  <a href="#experience--experiência"><img src="https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white" alt="Looker" /></a>
+  <a href="#experience--experiência"><img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" alt="DBeaver" /></a>
 </p>
 
 <p align="center"><b>Infraestrutura & suporte</b></p>
 <p align="center">
-  <a href="#experience"><img src="https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge&logo=zabbix&logoColor=white" alt="Zabbix" /></a>
-  <a href="#experience"><img src="https://img.shields.io/badge/Networking-2B6F77?style=for-the-badge&logo=&logoColor=white" alt="Networking" /></a>
-  <a href="#experience"><img src="https://img.shields.io/badge/Technical%20Support-334155?style=for-the-badge&logo=&logoColor=white" alt="Technical Support" /></a>
-  <a href="#experience"><img src="https://img.shields.io/badge/Documentation-475569?style=for-the-badge&logo=&logoColor=white" alt="Documentation" /></a>
+  <a href="#experience--experiência"><img src="https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge&logo=zabbix&logoColor=white" alt="Zabbix" /></a>
+  <a href="#experience--experiência"><img src="https://img.shields.io/badge/Networking-2B6F77?style=for-the-badge&logo=&logoColor=white" alt="Networking" /></a>
+  <a href="#experience--experiência"><img src="https://img.shields.io/badge/Technical%20Support-334155?style=for-the-badge&logo=&logoColor=white" alt="Technical Support" /></a>
+  <a href="#experience--experiência"><img src="https://img.shields.io/badge/Documentation-475569?style=for-the-badge&logo=&logoColor=white" alt="Documentation" /></a>
 </p>
 
 <details>
