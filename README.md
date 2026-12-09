@@ -33,43 +33,24 @@ Bacharel em Sistemas de Informação · Pós-graduado em Inteligência Analític
 
 ## Current work / Projetos em desenvolvimento
 
-I am developing software projects in private repositories, combining full-stack development, digital productivity and AI-assisted software engineering.
+I develop private software projects across full-stack web development, productivity and AI-assisted engineering.
 
 <p align="center">
-  <img src="assets/projects.svg" width="100%" alt="Logos Katholikos, Gestor de Tarefas AI, Code Engine and Claude Mods" />
+  <img src="assets/projects.svg" width="100%" alt="Content platform with Laravel, React and TypeScript. Productivity app with Laravel, Vue and TypeScript. AI developer tooling with AI coding agents and Python." />
 </p>
 
-### Logos Katholikos
-
-A digital educational platform for introducing people to the Eastern Catholic traditions. The project focuses on accessible explanations, introductory guides and an intuitive reading experience, with an architecture for public content and interactive features.
-
-**Stack:** PHP · Laravel · React · TypeScript · Blade · Vite
-
-### Gestor de Tarefas AI
-
-A productivity application in development for organizing tasks and workflows. The project explores a modern, responsive interface and the integration of AI-assisted task management.
-
-**Stack:** PHP · Laravel · Vue · TypeScript · Inertia.js · Tailwind CSS
-
-### Code Engine
-
-A control layer for AI coding agents that delegates development tasks, manages permissions and verifies project changes. It combines agent orchestration, approval workflows, code diffs and automated project checks.
-
-**Focus:** AI coding agents · Python · Git · Developer tooling
-
-### Claude Mods
-
-A collection of extensions for Claude Code designed to improve the development workflow, covering task progress, usage monitoring, model routing and coordination between coding sessions.
-
-**Focus:** Claude Code · AI tooling · Workflow automation
+| Project | What I work on | Technologies |
+| --- | --- | --- |
+| Content platform | Full-stack web platform for publishing educational content and building interactive user experiences. | PHP · Laravel · React · TypeScript |
+| Productivity app | Task management and workflow organization, with a modern web interface. | PHP · Laravel · Vue · TypeScript |
+| AI developer tooling | Tools for AI-assisted software development, task delegation, code review and project verification. | AI coding agents · Python |
 
 <details>
 <summary>🇧🇷 Projetos em português</summary>
 
-- **Logos Katholikos:** plataforma digital educacional que apresenta as tradições do Oriente católico, com explicações acessíveis, guias introdutórios e uma arquitetura voltada a conteúdo público e funcionalidades interativas.
-- **Gestor de Tarefas AI:** aplicação de produtividade em desenvolvimento para organização de tarefas e fluxos de trabalho, explorando interfaces modernas e integração de IA à gestão de tarefas.
-- **Code Engine:** camada de controle para agentes de programação, com delegação de tarefas, gestão de permissões, revisão de alterações e verificações automatizadas.
-- **Claude Mods:** coleção de extensões para o Claude Code, com acompanhamento de tarefas, monitoramento de consumo, roteamento de modelos e coordenação entre sessões.
+- **Plataforma de conteúdo:** desenvolvimento full-stack para publicação de conteúdo educacional e experiências interativas. PHP, Laravel, React e TypeScript.
+- **Aplicação de produtividade:** gestão de tarefas e organização de fluxos de trabalho. PHP, Laravel, Vue e TypeScript.
+- **Ferramentas de desenvolvimento com IA:** ferramentas para desenvolvimento assistido por agentes, delegação de tarefas, revisão de código e verificação de projetos. Agentes de programação e Python.
 
 </details>
 
@@ -83,30 +64,14 @@ A collection of extensions for Claude Code designed to improve the development w
 
 ## Experience / Experiência
 
-### Web development
+Experience in web development, data analysis and IT infrastructure. I have worked on an educational platform, REST APIs and relational databases, as well as dashboards, technical support, computer maintenance, networking, monitoring and technical documentation.
 
-Experience developing an educational platform, working with web interfaces, REST APIs and relational databases.
-
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-2B6F77?style=for-the-badge&logoColor=white)
-
-### Data & analytics
-
-Experience with data analysis and dashboard development, including querying relational databases and presenting insights.
-
-![Looker](https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
-
-### IT infrastructure
-
-Experience with technical support, computer maintenance, environment configuration, networking, monitoring and technical documentation.
-
-![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge&logo=zabbix&logoColor=white) ![Networking](https://img.shields.io/badge/Networking-2B6F77?style=for-the-badge&logoColor=white) ![Technical Support](https://img.shields.io/badge/Technical%20Support-334155?style=for-the-badge&logoColor=white) ![Documentation](https://img.shields.io/badge/Documentation-475569?style=for-the-badge&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-2B6F77?style=for-the-badge&logoColor=white) ![Looker](https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white) ![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge&logo=zabbix&logoColor=white) ![Networking](https://img.shields.io/badge/Networking-2B6F77?style=for-the-badge&logoColor=white) ![Technical Support](https://img.shields.io/badge/Technical%20Support-334155?style=for-the-badge&logoColor=white) ![Documentation](https://img.shields.io/badge/Documentation-475569?style=for-the-badge&logoColor=white)
 
 <details>
 <summary>🇧🇷 Experiência em português</summary>
 
-- **Desenvolvimento web:** plataforma educacional com Angular, TypeScript, C#, ASP.NET, APIs REST, PostgreSQL e DBeaver.
-- **Análise de dados:** dashboards e análises com Google Looker, PostgreSQL e DBeaver.
-- **Infraestrutura de TI:** suporte técnico, manutenção de computadores, configuração de ambientes, redes, monitoramento Zabbix e documentação técnica.
+Experiência em desenvolvimento web, análise de dados e infraestrutura de TI, atuando em uma plataforma educacional, APIs REST, bancos de dados relacionais, dashboards, suporte técnico, manutenção de computadores, redes, monitoramento e documentação técnica.
 
 </details>
 
