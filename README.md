@@ -11,6 +11,8 @@
   <img src="https://img.shields.io/badge/DataGrip-000000?style=for-the-badge&logo=jetbrains&logoColor=white" alt="DataGrip" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/TRAE-00D6A3?style=for-the-badge&logoColor=white" alt="TRAE" />
+  <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=openai&logoColor=white" alt="Codex" />
 </p>
 
 ---
