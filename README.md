@@ -1,135 +1,55 @@
-<p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Cesar Duque — Software development, Data and AI" />
-</p>
+<img src="assets/terrain.svg" width="100%" alt="Cesar Duque · Full-stack developer">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/cesar-duque-leal-silva/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://cesar-duque.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfólio-64e8d9?style=flat-square&logo=githubpages&logoColor=10192a" alt="Portfólio" /></a>
-  <a href="https://github.com/Cesar-Duque?tab=repositories"><img src="https://img.shields.io/badge/Repositórios-a79bff?style=flat-square&logo=github&logoColor=10192a" alt="Repositórios" /></a>
-</p>
+<p><a href="https://cesar-duque.github.io/portfolio/"><strong>Portfólio ↗</strong></a> · <a href="https://www.linkedin.com/in/cesar-duque-leal-silva/">LinkedIn</a> · <a href="https://github.com/Cesar-Duque?tab=repositories">Repositórios</a></p>
 
-## About / Sobre
+<p>Desenvolvo aplicações web com React, Laravel e .NET. Aqui você pode testar três ferramentas que criei para explorar repositórios, monitorar sites e reproduzir bugs.</p>
 
-I build AI-first software at the intersection of web development, data and artificial intelligence, with a focus on LLM applications, retrieval-augmented generation (RAG) and semantic search.
+<h2>GitPulse</h2>
 
-Bachelor's degree in Information Systems · Postgraduate specialization in Analytical Intelligence and Data Analysis.
+<p>No GitPulse, você pode comparar dois perfis do GitHub, explorar o histórico de repositórios e exportar um resumo em PNG. Usei React e TypeScript na interface, Recharts nos gráficos e Canvas para gerar a imagem no navegador.</p>
 
-<details>
-<summary>🇧🇷 Ler em português</summary>
+<a href="https://cesar-duque.github.io/gitpulse/?user=Cesar-Duque&amp;compare=octocat"><img src="assets/gitpulse.png" width="100%" alt="GitPulse com o histórico de repositórios e a distribuição por linguagem"></a>
 
-Desenvolvo software AI-first, combinando desenvolvimento web, dados e inteligência artificial. Foco em aplicações com LLMs, RAG e busca semântica.
+<p><a href="https://cesar-duque.github.io/gitpulse/?user=Cesar-Duque&amp;compare=octocat"><strong>Comparar perfis ↗</strong></a> · <a href="https://github.com/Cesar-Duque/gitpulse">Ver código</a></p>
 
-Bacharel em Sistemas de Informação · Pós-graduado em Inteligência Analítica e Análise de Dados.
+<h2>Mais projetos</h2>
 
-</details>
+<h3>Uptime Radar</h3>
 
-## Stack
+<p>Um serviço em ASP.NET Core verifica sites em segundo plano e registra os resultados no PostgreSQL. No painel, dá para ver quando a latência subiu e quanto tempo durou cada incidente.</p>
 
-<p align="center">
-  <img src="assets/stack-layers.svg" width="100%" alt="Current stack in layers: front-end React, TypeScript and Vue; back-end Laravel, PHP, MySQL, Docker and DataGrip; AI and data Python, LLMs, RAG and Claude" />
-</p>
+<p><a href="https://cesar-duque.github.io/uptime-radar/"><strong>Explorar dados simulados ↗</strong></a> · <a href="https://github.com/Cesar-Duque/uptime-radar">Ver código</a></p>
 
-**Dev toolkit:** Claude · Codex · TRAE · GitHub · DataGrip · DBeaver
+<h3>MockForge</h3>
 
-<details>
-<summary>Histórico / Earlier stack</summary>
+<p>Gera dados fictícios em português brasileiro pelo navegador ou pela API em .NET. Se um teste falhar, basta repetir a mesma configuração e a mesma semente para recuperar os dados que provocaram a falha.</p>
 
-Angular · C# · ASP.NET Core · Dapper · SQL Server · PostgreSQL · Node.js · Prisma · Looker · Zabbix
+<p><a href="https://cesar-duque.github.io/mockforge/"><strong>Gerar dados de teste ↗</strong></a> · <a href="https://github.com/Cesar-Duque/mockforge">Ver código</a></p>
 
-</details>
+<h2>Como trabalho</h2>
 
-## Projects / Projetos
+<p>Na minha fábrica de sites, costumo comparar versões da mesma página com o conteúdo real. No celular, verifico se o título ainda funciona em duas linhas, se a foto mantém o assunto em foco e se a ação principal continua fácil de encontrar.</p>
 
-<p align="center">
-  <img src="assets/projects.svg" width="100%" alt="Content platform with Laravel, React and TypeScript. Productivity app with Laravel, Vue and TypeScript. AI developer tooling with AI coding agents and Python." />
-</p>
-
-<table align="center">
-<tr>
-<td width="33%" valign="top" align="center">
-  <h3>Content platform</h3>
-  <p>Full-stack platform for publishing educational content and interactive experiences.</p>
-  <p>
-    <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-    <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-    <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=000" alt="React" />
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  </p>
-</td>
-<td width="33%" valign="top" align="center">
-  <h3>Productivity app</h3>
-  <p>Task management and workflow organization with a modern web interface.</p>
-  <p>
-    <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-    <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-    <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=000" alt="Vue" />
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  </p>
-</td>
-<td width="33%" valign="top" align="center">
-  <h3>AI developer tooling</h3>
-  <p>Tools for AI-assisted development: task delegation, code review and project verification.</p>
-  <p>
-    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-    <img src="https://img.shields.io/badge/AI%20agents-64e8d9?style=flat-square&logo=&logoColor=10192a" alt="AI agents" />
-  </p>
-</td>
-</tr>
-</table>
+<p>Também desenvolvo plataformas educacionais com PHP, Laravel e React. Em IA, meu foco é a busca semântica e o uso de documentos como contexto para respostas de modelos de linguagem (RAG).</p>
 
 <details>
-<summary>🇧🇷 Projetos em português</summary>
-
-- **Plataforma de conteúdo:** publicação de conteúdo educacional e experiências interativas. PHP, Laravel, React e TypeScript.
-- **Aplicação de produtividade:** gestão de tarefas e organização de fluxos de trabalho. PHP, Laravel, Vue e TypeScript.
-- **Ferramentas de desenvolvimento com IA:** delegação de tarefas, revisão de código e verificação de projetos. Agentes de programação e Python.
-
+<summary>Formação e experiência</summary>
+<p>Sou bacharel em Sistemas de Informação e pós-graduado em Inteligência Analítica e Análise de Dados. Minha experiência inclui suporte técnico, redes, monitoramento com Zabbix e análise de dados com SQL e Looker.</p>
 </details>
-
-## GitHub activity / Atividade
-
-<p align="center">
-  <img src="assets/stats.svg" width="100%" alt="GitHub stats: repositories, stars, followers, commits and pull requests in the last year" />
-</p>
-
-<p align="center">
-  <img src="assets/languages.svg" width="100%" alt="Most used languages across public repositories" />
-</p>
-
-<p align="center">
-  <img src="assets/contribution-map.svg" width="100%" alt="Isometric GitHub contribution calendar, refreshed daily" />
-</p>
-
-[View contributions on GitHub](https://github.com/Cesar-Duque)
-
-## Experience / Experiência
-
-<p align="center"><b>Web & APIs</b></p>
-<p align="center">
-  <a href="#experience--experiência"><img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" /></a>
-  <a href="#experience--experiência"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
-  <a href="#experience--experiência"><img src="https://img.shields.io/badge/ASP.NET%20(C%23)-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET (C#)" /></a>
-</p>
-
-<p align="center"><b>Dados</b></p>
-<p align="center">
-  <a href="#experience--experiência"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /></a>
-  <a href="#experience--experiência"><img src="https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white" alt="Looker" /></a>
-  <a href="#experience--experiência"><img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" alt="DBeaver" /></a>
-</p>
-
-<p align="center"><b>Infraestrutura & suporte</b></p>
-<p align="center">
-  <a href="#experience--experiência"><img src="https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge&logo=zabbix&logoColor=white" alt="Zabbix" /></a>
-  <a href="#experience--experiência"><img src="https://img.shields.io/badge/Networking-2B6F77?style=for-the-badge&logo=&logoColor=white" alt="Networking" /></a>
-  <a href="#experience--experiência"><img src="https://img.shields.io/badge/Technical%20Support-334155?style=for-the-badge&logo=&logoColor=white" alt="Technical Support" /></a>
-  <a href="#experience--experiência"><img src="https://img.shields.io/badge/Documentation-475569?style=for-the-badge&logo=&logoColor=white" alt="Documentation" /></a>
-</p>
 
 <details>
-<summary>🇧🇷 Experiência em português</summary>
-
-- **Desenvolvimento web e dados:** plataforma educacional, APIs REST, bancos de dados relacionais e dashboards.
-- **Infraestrutura de TI:** suporte técnico, redes, monitoramento e documentação técnica.
-
+<summary>About me in English</summary>
+<p>I'm Cesar, a full-stack developer working on educational platforms, developer tools and semantic search. I build web applications with React, TypeScript, Laravel and .NET. I have a degree in Information Systems and a postgraduate specialization in Analytical Intelligence and Data Analysis.</p>
+<p>Try <a href="https://cesar-duque.github.io/gitpulse/">GitPulse</a> to compare GitHub profiles, explore simulated incidents in <a href="https://cesar-duque.github.io/uptime-radar/">Uptime Radar</a> or generate repeatable Brazilian Portuguese test data with <a href="https://cesar-duque.github.io/mockforge/">MockForge</a>.</p>
 </details>
+
+<h2>Atividade no GitHub</h2>
+
+<img src="assets/contribution-map.svg" width="100%" alt="Calendário de contribuições de Cesar Duque no GitHub">
+
+<details>
+<summary>Estatísticas e linguagens</summary>
+<img src="assets/stats.svg" width="100%" alt="Estatísticas do perfil">
+<img src="assets/languages.svg" width="100%" alt="Linguagens dos repositórios públicos">
+</details>
+
