@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img">
+<title>AXIOM: do pedido ao commit</title>
+<desc>Exemplo animado: a pessoa escreve o pedido, autoriza os arquivos enviados, acompanha os testes, lê o diff e aprova o commit em um branch novo.</desc>
+<style>
+text{font-family:Geist,system-ui,-apple-system,"Segoe UI",sans-serif;fill:#fafafa}
+.m{font-family:ui-monospace,"Cascadia Mono",Consolas,Menlo,monospace;font-size:22px;white-space:pre}
+.h{font-size:22px;fill:#a1a1aa}.b{font-size:32px;font-weight:600}.s{font-size:22px;font-weight:600;fill:#c4f82a}
+.x{fill:#a1a1aa}.k{fill:#09090b;font-size:22px;font-weight:600;text-anchor:middle}.l{fill:#fafafa}
+.a,.c{animation-duration:18s;animation-iteration-count:infinite;animation-timing-function:ease-out}
+.c{animation-timing-function:linear}
+.o{transform-box:fill-box;transform-origin:center}.w{transform-box:fill-box;transform-origin:right;animation-timing-function:linear}
+.bar{transform-origin:40px 0;animation-timing-function:ease-in-out}
+@keyframes c0{0%,18.33%{opacity:1}20.00%,98.33%{opacity:0}100%{opacity:1}}
+@keyframes p0{0%,18.33%{fill:#fafafa}20.00%,98.33%{fill:#c4f82a}100%{fill:#fafafa}}
+@keyframes c1{0%,20.00%{opacity:0}21.67%,39.44%{opacity:1}41.11%,100%{opacity:0}}
+@keyframes p1{0%,20.00%{fill:#8a8a93}21.67%,39.44%{fill:#fafafa}41.11%,98.33%{fill:#c4f82a}100%{fill:#8a8a93}}
+@keyframes c2{0%,41.11%{opacity:0}42.78%,56.11%{opacity:1}57.78%,100%{opacity:0}}
+@keyframes p2{0%,41.11%{fill:#8a8a93}42.78%,56.11%{fill:#fafafa}57.78%,98.33%{fill:#c4f82a}100%{fill:#8a8a93}}
+@keyframes c3{0%,57.78%{opacity:0}59.44%,76.11%{opacity:1}77.78%,100%{opacity:0}}
+@keyframes p3{0%,57.78%{fill:#8a8a93}59.44%,76.11%{fill:#fafafa}77.78%,98.33%{fill:#c4f82a}100%{fill:#8a8a93}}
+@keyframes c4{0%,77.78%{opacity:0}79.44%,98.33%{opacity:1}100.00%,100%{opacity:0}}
+@keyframes p4{0%,77.78%{fill:#8a8a93}79.44%,86.11%{fill:#fafafa}87.22%,98.33%{fill:#c4f82a}100%{fill:#8a8a93}}
+@keyframes barra{0%{transform:scaleX(0)}4.44%{transform:scaleX(.2)}20.00%{transform:scaleX(0.2)}23.89%{transform:scaleX(0.4)}41.11%{transform:scaleX(0.4)}45.00%{transform:scaleX(0.6)}57.78%{transform:scaleX(0.6)}61.67%{transform:scaleX(0.8)}77.78%{transform:scaleX(0.8)}81.67%{transform:scaleX(1.0)}98.33%{transform:scaleX(1);opacity:1}99.72%{transform:scaleX(1);opacity:0}100%{transform:scaleX(0);opacity:0}}
+@keyframes a1{0%,22.22%{opacity:0;transform:translateY(6px)}23.89%,100%{opacity:1;transform:none}}
+@keyframes a2{0%,24.44%{opacity:0;transform:translateY(6px)}26.11%,100%{opacity:1;transform:none}}
+@keyframes a3{0%,27.22%{opacity:0;transform:translateY(6px)}28.89%,100%{opacity:1;transform:none}}
+@keyframes a4{0%,30.56%{opacity:0;transform:translateY(6px)}32.22%,100%{opacity:1;transform:none}}
+@keyframes t1{0%,45.56%{opacity:0;transform:translateY(6px)}47.22%,100%{opacity:1;transform:none}}
+@keyframes t2{0%,50.00%{opacity:0;transform:translateY(6px)}51.67%,100%{opacity:1;transform:none}}
+@keyframes d1{0%,60.56%{opacity:0;transform:translateY(6px)}62.22%,100%{opacity:1;transform:none}}
+@keyframes d2{0%,62.78%{opacity:0;transform:translateY(6px)}64.44%,100%{opacity:1;transform:none}}
+@keyframes m1{0%,88.33%{opacity:0;transform:translateY(6px)}90.00%,100%{opacity:1;transform:none}}
+@keyframes w1{0%,2.22%{transform:scaleX(1)}8.89%,98.33%{transform:scaleX(0)}100%{transform:scaleX(1)}}
+@keyframes w2{0%,8.89%{transform:scaleX(1)}13.33%,98.33%{transform:scaleX(0)}100%{transform:scaleX(1)}}
+@keyframes cur{0%,8.83%{opacity:0}8.89%,100%{opacity:1}}
+@keyframes b1{0%,35.56%{transform:none}36.22%{transform:scale(.94)}37.22%,100%{transform:none}}
+@keyframes b2{0%,84.44%{transform:none}85.11%{transform:scale(.94)}86.11%,100%{transform:none}}
+@keyframes linha{0%,86.67%{stroke-dashoffset:100}90.56%,100%{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.a,.c{animation:none}.c{display:none}.fixo{display:inline}.w{display:none}}
+</style>
+<rect width="800" height="440" rx="16" fill="#09090b"/>
+<text x="40" y="46" class="m" style="fill:#c4f82a;font-weight:700;letter-spacing:5px">AXIOM</text>
+<text x="760" y="46" class="h" text-anchor="end">Exemplo</text>
+<text class="s a" x="40" y="98" style="animation-name:p0">Pedido</text><text class="s a" x="184" y="98" style="animation-name:p1">Arquivos</text><text class="s a" x="328" y="98" style="animation-name:p2">Testes</text><text class="s a" x="472" y="98" style="animation-name:p3">Diff</text><text class="s a" x="616" y="98" style="animation-name:p4">Commit</text>
+<rect x="40" y="114" width="720" height="3" fill="#27272a"/>
+<rect class="a bar" x="40" y="114" width="720" height="3" fill="#c4f82a" style="animation-name:barra"/>
+
+<g class="c" style="animation-name:c0">
+<text x="40" y="182" class="h">Você escreve a tarefa</text>
+<text x="40" y="244" class="b">O desconto de 10% passa a valer</text>
+<text x="40" y="290" class="b">só acima de R$ 1.500.</text>
+<g class="a w" style="animation-name:w1"><rect x="36" y="210" width="620" height="44" fill="#09090b"/><rect x="36" y="214" width="3" height="36" fill="#c4f82a"/></g>
+<g class="a w" style="animation-name:w2"><rect x="36" y="256" width="620" height="44" fill="#09090b"/><rect class="c" style="animation-name:cur" x="36" y="260" width="3" height="36" fill="#c4f82a"/></g>
+</g>
+
+<g class="c" style="animation-name:c1">
+<text x="40" y="172" class="h">Você vê o que vai para o modelo</text>
+<g class="a" style="animation-name:a1"><path d="M42 216l6 6 11-13" fill="none" stroke="#c4f82a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="76" y="222" class="m">app/Services/Desconto.php</text></g>
+<g class="a" style="animation-name:a2"><path d="M42 260l6 6 11-13" fill="none" stroke="#c4f82a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="76" y="266" class="m">tests/DescontoTest.php</text></g>
+<g class="a" style="animation-name:a3"><path d="M43 303h14" stroke="#a1a1aa" stroke-width="3" stroke-linecap="round"/><text x="76" y="310" class="m x">.env</text><text x="760" y="310" class="h" text-anchor="end">fica na sua máquina</text></g>
+<g class="a" style="animation-name:a4"><g class="a o" style="animation-name:b1"><rect x="40" y="346" width="210" height="56" rx="8" fill="#c4f82a"/><text x="145" y="382" class="k">Autorizar envio</text></g></g>
+</g>
+
+<g class="c" style="animation-name:c2">
+<text x="40" y="172" class="h">A verificação roda isolada</text>
+<text x="40" y="232" class="m">composer check</text>
+<g class="a" style="animation-name:t1"><path d="M42 280l6 6 11-13" fill="none" stroke="#c4f82a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="76" y="287" class="b" style="font-size:26px">Análise do código</text></g>
+<g class="a" style="animation-name:t2"><path d="M42 328l6 6 11-13" fill="none" stroke="#c4f82a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="76" y="335" class="b" style="font-size:26px">Testes do projeto</text></g>
+</g>
+
+<g class="c fixo" style="animation-name:c3">
+<text x="40" y="172" class="h">Você lê o que mudou</text>
+<text x="40" y="222" class="m x">app/Services/Desconto.php</text>
+<g class="a" style="animation-name:d1"><rect x="40" y="248" width="720" height="52" rx="4" fill="#3b1219"/><text x="56" y="281" class="m" style="fill:#fda4af">- return $total &gt; 1000;</text></g>
+<g class="a" style="animation-name:d2"><rect x="40" y="306" width="720" height="52" rx="4" fill="#1d2b0a"/><text x="56" y="339" class="m" style="fill:#d9f99d">+ return $total &gt; 1500;</text></g>
+</g>
+
+<g class="c" style="animation-name:c4">
+<text x="40" y="172" class="h">Nada entra sem a sua aprovação</text>
+<g class="a o" style="animation-name:b2"><rect x="40" y="204" width="140" height="56" rx="8" fill="#c4f82a"/><text x="110" y="240" class="k">Aprovar</text></g>
+<rect x="197" y="205" width="138" height="54" rx="8" fill="none" stroke="#52525b" stroke-width="2"/><text x="266" y="240" class="k l">Recusar</text>
+<path d="M40 380H760" stroke="#52525b" stroke-width="3"/><circle cx="90" cy="380" r="8" fill="#a1a1aa"/><circle cx="190" cy="380" r="8" fill="#a1a1aa"/>
+<path class="a" style="animation-name:linha" pathLength="100" stroke-dasharray="100" d="M190 380C240 380 240 320 290 320H380" fill="none" stroke="#c4f82a" stroke-width="3"/>
+<g class="a" style="animation-name:m1"><circle cx="380" cy="320" r="10" fill="#c4f82a"/><text x="406" y="328" class="h l">Commit em um branch novo</text></g>
+</g>
+</svg>
