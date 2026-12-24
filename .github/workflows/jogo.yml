@@ -1,0 +1,34 @@
+name: Jogo do diff
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: jogo-do-diff
+  cancel-in-progress: false
+
+jobs:
+  votar:
+    if: startsWith(github.event.issue.title, 'diff:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: Responder aos votos e atualizar o placar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMERO: ${{ github.event.issue.number }}
+        run: python3 scripts/jogo.py
+      - name: Salvar o placar
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: atualiza o placar do jogo' README.md
+          git pull --rebase origin main
+          git push origin HEAD:main

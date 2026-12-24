@@ -45,6 +45,25 @@ Criei o AXIOM porque queria delegar uma tarefa a um agente e ainda conseguir aco
 
 Veja também [SchemaFlow](https://cesar-duque.github.io/schemaflow/), [LogLens](https://cesar-duque.github.io/loglens/) e [DevTools Hub](https://cesar-duque.github.io/devtools-hub/).
 
+## Aprove ou rejeite
+
+Um agente entregou esta mudança. Ela faz o que foi pedido?
+
+<!-- jogo -->
+**Pedido:** O desconto de 10% passa a valer só acima de R$ 1.500.
+
+```diff
+- return $total > 1000;
++ return $total >= 1500;
+```
+
+<a href="https://github.com/Cesar-Duque/Cesar-Duque/issues/new?title=diff%3A1%3Aaprovar&amp;body=Clique+em+Create+para+enviar+o+seu+voto."><img src="assets/aprovar.svg" height="44" alt="Aprovar"></a> <a href="https://github.com/Cesar-Duque/Cesar-Duque/issues/new?title=diff%3A1%3Arejeitar&amp;body=Clique+em+Create+para+enviar+o+seu+voto."><img src="assets/rejeitar.svg" height="44" alt="Rejeitar"></a>
+
+Ninguém votou ainda. O primeiro voto pode ser o seu.
+
+<sub>O botão abre uma issue pronta: clique em **Create** e a resposta chega nela em instantes. O voto é público e exige conta no GitHub.</sub>
+<!-- /jogo -->
+
 ## Como trabalho
 
 Quando trabalho com RAG, uma das primeiras coisas que confiro é o que a busca trouxe. Se a resposta saiu errada, quero saber se o trecho certo chegou ao modelo antes de mexer no prompt.
