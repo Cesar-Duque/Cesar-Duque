@@ -31,6 +31,29 @@ DIFFS = {
         "+ return pedidos.sort((a, b) => b.valor - a.valor).slice(0, 10);",
         "rejeitar",
         "`sort` reordena a própria lista `pedidos`. `toSorted` ou uma cópia antes de ordenar resolveria."),
+    4: ("Listar os pedidos com o nome do cliente, sem fazer uma consulta para cada pedido.",
+        "- $pedidos = Pedido::all();\n+ $pedidos = Pedido::with('cliente')->get();",
+        "aprovar",
+        "`with` busca todos os clientes de uma vez. Antes, cada `$pedido->cliente` faria uma nova consulta."),
+    5: ("Usar o limite 10 só quando nenhum for informado. Zero é um valor válido.",
+        "- const limite = filtro.limite;\n+ const limite = filtro.limite || 10;",
+        "rejeitar",
+        "`||` também troca o zero por 10. `??` só usa o padrão quando o valor é `null` ou `undefined`."),
+    6: ("Avisar que terminou só depois que todos os e-mails forem enviados.",
+        "- emails.forEach((email) => enviar(email));\n"
+        "+ emails.forEach(async (email) => await enviar(email));\n  avisarFim();",
+        "rejeitar",
+        "`forEach` não espera as funções assíncronas, então o aviso sai antes dos envios. "
+        "`await Promise.all(emails.map(enviar))` resolveria."),
+    7: ("Somar os preços, que são `decimal`, sem perder precisão.",
+        "- double total = itens.Sum(i => (double)i.Preco);\n+ decimal total = itens.Sum(i => i.Preco);",
+        "aprovar",
+        "A conversão para `double` introduzia erros em valores como 0,10. Agora a soma inteira usa `decimal`."),
+    8: ("Fazer cada pedido novo começar com a própria lista de itens.",
+        "- def novo_pedido(itens=[]):\n+ def novo_pedido(itens=None):\n+     itens = [] if itens is None else itens",
+        "aprovar",
+        "Em Python, `itens=[]` cria uma única lista, dividida entre todas as chamadas. "
+        "Com `None`, cada chamada cria a sua."),
 }
 
 
@@ -75,7 +98,7 @@ def resposta(issue, votos):
     if votos[issue["user"]["id"], n][0] != issue["number"]:
         partes.append("Você já tinha votado neste diff, então o placar conta só o primeiro voto.")
     if n + 1 in DIFFS:
-        partes.append(f"---\n\n### Próximo diff\n\n{desafio(n + 1)}\n\n"
+        partes.append(f"---\n\n### Próximo diff ({n + 1} de {len(DIFFS)})\n\n{desafio(n + 1)}\n\n"
                       f"[**Aprovar**]({link(n + 1, 'aprovar')}) · [**Rejeitar**]({link(n + 1, 'rejeitar')})")
     else:
         partes.append(f"Esse era o último diff. [Voltar ao perfil](https://github.com/{REPO.split('/')[0]})")
@@ -119,7 +142,9 @@ def teste():
     assert "Ninguém votou" in secao({})
     assert "### Acertou" in resposta(issues[1], votos) and "já tinha votado" not in resposta(issues[1], votos)
     assert "### Não foi" in resposta(issues[0], votos) and "já tinha votado" in resposta(issues[0], votos)
-    ultimo = v(9, 4, "diff:3:rejeitar")
+    assert list(DIFFS) == list(range(1, len(DIFFS) + 1)) and len(DIFFS) <= 9  # VOTO aceita um dígito
+    assert all(d[2] in ("aprovar", "rejeitar") for d in DIFFS.values())
+    ultimo = v(9, 4, f"diff:{len(DIFFS)}:aprovar")
     assert "último diff" in resposta(ultimo, apurar([ultimo]))
     assert len(SECAO.findall(README.read_text(encoding="utf-8"))) == 1
     print("ok")
