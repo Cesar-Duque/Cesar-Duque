@@ -19,6 +19,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main # o padrão é o commit de quando a issue foi aberta, já velho se houver fila
       - name: Responder aos votos e atualizar o placar
         env:
           GH_TOKEN: ${{ github.token }}
