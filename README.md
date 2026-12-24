@@ -4,7 +4,15 @@
 
 Sou o Cesar, desenvolvedor full stack. Uso agentes de IA para escrever e revisar código e trabalho com LLMs, RAG e busca semântica em aplicações web.
 
-**React · TypeScript · Laravel · .NET · PostgreSQL · Docker · Python · LLMs e RAG**
+<p>
+<img src="assets/stack/react.svg" height="32" alt="React">
+<img src="assets/stack/typescript.svg" height="32" alt="TypeScript">
+<img src="assets/stack/laravel.svg" height="32" alt="Laravel">
+<img src="assets/stack/dotnet.svg" height="32" alt=".NET">
+<img src="assets/stack/postgresql.svg" height="32" alt="PostgreSQL">
+<img src="assets/stack/docker.svg" height="32" alt="Docker">
+<img src="assets/stack/python.svg" height="32" alt="Python">
+</p>
 
 ## AXIOM
 
@@ -64,9 +72,12 @@ Votos: **1** · Acertos: **100%**
 <sub>O botão abre uma issue pronta: clique em **Create** e a resposta chega nela em instantes. O voto é público e exige conta no GitHub.</sub>
 <!-- /jogo -->
 
-## Como trabalho
+## Com o que trabalho
 
-Quando trabalho com RAG, uma das primeiras coisas que confiro é o que a busca trouxe. Se a resposta saiu errada, quero saber se o trecho certo chegou ao modelo antes de mexer no prompt.
+- **Front-end:** React, TypeScript e Next.js
+- **Back-end:** Laravel, .NET e Python
+- **Banco e infraestrutura:** PostgreSQL e Docker
+- **IA:** LLMs, RAG, busca semântica e agentes de código
 
 ## Formação e experiência
 
