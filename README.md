@@ -10,7 +10,7 @@ Sou o Cesar, desenvolvedor full stack. Uso agentes de IA para escrever e revisar
 
 Criei o AXIOM porque queria delegar uma tarefa a um agente e ainda conseguir acompanhar cada mudança no meu repositório. Nele, escolho o modelo, confiro quais arquivos vão ser enviados e reviso o diff e os testes antes de aprovar o commit.
 
-<a href="https://axiom.lscs.com.br/"><img src="assets/axiom.svg" width="100%" alt="Exemplo animado do AXIOM: pedido, arquivos autorizados, testes, diff e commit aprovado"></a>
+<a href="https://axiom.lscs.com.br/"><picture><source media="(max-width: 767px)" srcset="assets/axiom-celular.svg"><img src="assets/axiom.svg" width="100%" alt="Exemplo animado do AXIOM: pedido, arquivos autorizados, testes, diff e commit aprovado"></picture></a>
 
 [**Conhecer o AXIOM**](https://axiom.lscs.com.br/)
 
