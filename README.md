@@ -59,7 +59,7 @@ Um agente entregou esta mudança. Ela faz o que foi pedido?
 
 <a href="https://github.com/Cesar-Duque/Cesar-Duque/issues/new?title=diff%3A1%3Aaprovar&amp;body=Clique+em+Create+para+enviar+o+seu+voto."><img src="assets/aprovar.svg" height="44" alt="Aprovar"></a> <a href="https://github.com/Cesar-Duque/Cesar-Duque/issues/new?title=diff%3A1%3Arejeitar&amp;body=Clique+em+Create+para+enviar+o+seu+voto."><img src="assets/rejeitar.svg" height="44" alt="Rejeitar"></a>
 
-Ninguém votou ainda. O primeiro voto pode ser o seu.
+Votos: **1** · Acertos: **100%**
 
 <sub>O botão abre uma issue pronta: clique em **Create** e a resposta chega nela em instantes. O voto é público e exige conta no GitHub.</sub>
 <!-- /jogo -->
