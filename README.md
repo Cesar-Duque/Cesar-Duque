@@ -51,6 +51,8 @@ Criei o AXIOM porque queria delegar uma tarefa a um agente e ainda conseguir aco
 </tr>
 </table>
 
+**[RAG do zero](https://github.com/Cesar-Duque/rag-do-zero)**: responde perguntas sobre documentos em Markdown e cita as fontes. Busca escrita à mão em Python, com embeddings e BM25.
+
 Veja também [SchemaFlow](https://cesar-duque.github.io/schemaflow/), [LogLens](https://cesar-duque.github.io/loglens/) e [DevTools Hub](https://cesar-duque.github.io/devtools-hub/).
 
 ## Aprove ou rejeite
