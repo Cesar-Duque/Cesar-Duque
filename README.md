@@ -94,7 +94,7 @@ Votos: **1** · Acertos: **100%**
 ## Experiência
 
 **Printer Trace** · Desenvolvedor Full Stack, BI e Dados · jan. 2026 até hoje<br>
-Plataforma própria de análise de dados, dashboards e relatórios.
+Plataforma própria de análise de dados, com dashboards e relatórios no Looker.
 
 **iMoth Tecnologia** · Desenvolvedor Full Stack Júnior · set. a nov. 2026<br>
 Sistemas sob medida com integração de LLMs e automações.
