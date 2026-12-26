@@ -91,9 +91,24 @@ Votos: **1** · Acertos: **100%**
 - **Banco e infraestrutura:** PostgreSQL e Docker
 - **IA:** LLMs, RAG, busca semântica e agentes de código
 
-## Formação e experiência
+## Experiência
 
-Sou bacharel em Sistemas de Informação e pós-graduado em Inteligência Analítica e Análise de Dados. Minha experiência inclui suporte técnico, redes, monitoramento com Zabbix e análise de dados com SQL e Looker.
+**Printer Trace** · Desenvolvedor Full Stack, BI e Dados · jan. 2026 até hoje<br>
+Plataforma própria de análise de dados, dashboards e relatórios.
+
+**iMoth Tecnologia** · Desenvolvedor Full Stack Júnior · set. a nov. 2026<br>
+Sistemas sob medida com integração de LLMs e automações.
+
+**Vilainfo** · Estágio em Desenvolvimento Web · jul. 2024 a jun. 2025<br>
+Plataforma educacional com simulados, flashcards e planejamento de estudos. Angular, C#, ASP.NET e PostgreSQL.
+
+**Universidade Vila Velha** · Estágio em TI · jun. 2022 a maio 2024<br>
+Suporte técnico, redes e monitoramento com Zabbix.
+
+## Formação
+
+- MBA em Inteligência Analítica e Análise de Dados, UVV, 2026
+- Bacharelado em Sistemas de Informação, UVV, 2025
 
 ## In English
 
