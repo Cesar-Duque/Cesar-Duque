@@ -1,4 +1,4 @@
-<img src="assets/terrain.svg" width="100%" alt="Cesar Duque · Full-stack developer">
+<picture><source media="(max-width: 767px)" srcset="assets/terrain-celular.svg"><img src="assets/terrain.svg" width="100%" alt="Cesar Duque · Full-stack developer"></picture>
 
 [**Portfólio**](https://cesar-duque.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/cesar-duque-leal-silva/) · [English](#in-english)
 
