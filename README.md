@@ -32,7 +32,7 @@ Criei o AXIOM porque queria delegar uma tarefa a um agente e ainda conseguir aco
 <p><sub>React · TypeScript</sub><br><a href="https://cesar-duque.github.io/gitpulse/?user=Cesar-Duque&amp;compare=octocat">Demo</a> · <a href="https://github.com/Cesar-Duque/gitpulse">Código</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://cesar-duque.github.io/uptime-radar/"><img src="assets/uptime-radar.png" width="100%" alt="Painel do Uptime Radar com o estado dos sites monitorados"></a>
+<a href="https://cesar-duque.github.io/uptime-radar/"><img src="assets/uptime-radar.svg" width="100%" alt="Exemplo animado do Uptime Radar: a API de pedidos fica indisponível e volta a responder"></a>
 <p><strong>Uptime Radar</strong><br>Monitora latência e incidentes. Demo com dados simulados.</p>
 <p><sub>.NET · PostgreSQL · Docker</sub><br><a href="https://cesar-duque.github.io/uptime-radar/">Demo</a> · <a href="https://github.com/Cesar-Duque/uptime-radar">Código</a></p>
 </td>
