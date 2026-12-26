@@ -49,9 +49,19 @@ Criei o AXIOM porque queria delegar uma tarefa a um agente e ainda conseguir aco
 <p><sub>Next.js · TypeScript · PostgreSQL · Docker</sub><br><a href="https://cesar-duque.github.io/devboard/">Demo</a> · <a href="https://github.com/Cesar-Duque/devboard">Código</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Cesar-Duque/rag-do-zero"><img src="assets/rag.svg" width="100%" alt="Exemplo animado do RAG do zero: pergunta, trechos encontrados e resposta com a fonte"></a>
+<p><strong>RAG do zero</strong><br>Responde perguntas sobre documentos e cita as fontes.</p>
+<p><sub>Python · Embeddings · BM25</sub><br><a href="https://github.com/Cesar-Duque/rag-do-zero">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Cesar-Duque/gestor-tarefas-laravel-react"><img src="assets/gestor-tarefas.png" width="100%" alt="Lista de tarefas do Gestor de Tarefas com status, prioridade e vencimento"></a>
+<p><strong>Gestor de Tarefas</strong><br>Tarefas com categorias, filtros e login por usuário.</p>
+<p><sub>Laravel · React · Sanctum</sub><br><a href="https://github.com/Cesar-Duque/gestor-tarefas-laravel-react">Código</a></p>
+</td>
+</tr>
 </table>
-
-**[RAG do zero](https://github.com/Cesar-Duque/rag-do-zero)**: responde perguntas sobre documentos em Markdown e cita as fontes. Busca escrita à mão em Python, com embeddings e BM25.
 
 Veja também [SchemaFlow](https://cesar-duque.github.io/schemaflow/), [LogLens](https://cesar-duque.github.io/loglens/) e [DevTools Hub](https://cesar-duque.github.io/devtools-hub/).
 
