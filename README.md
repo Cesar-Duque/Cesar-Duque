@@ -44,7 +44,7 @@ Criei o AXIOM porque queria delegar uma tarefa a um agente e ainda conseguir aco
 <p><sub>.NET · Swagger</sub><br><a href="https://cesar-duque.github.io/mockforge/">Demo</a> · <a href="https://github.com/Cesar-Duque/mockforge">Código</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://cesar-duque.github.io/devboard/"><img src="assets/devboard.png" width="100%" alt="Quadro Kanban do DevBoard com tarefas em quatro etapas"></a>
+<a href="https://cesar-duque.github.io/devboard/"><img src="assets/devboard.svg" width="100%" alt="Exemplo animado do DevBoard: uma tarefa é arrastada de Em revisão para Concluído"></a>
 <p><strong>DevBoard</strong><br>Quadro Kanban para tarefas de projeto.</p>
 <p><sub>Next.js · TypeScript · PostgreSQL · Docker</sub><br><a href="https://cesar-duque.github.io/devboard/">Demo</a> · <a href="https://github.com/Cesar-Duque/devboard">Código</a></p>
 </td>
