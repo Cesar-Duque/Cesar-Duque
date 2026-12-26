@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250" role="img">
+<title>RAG do zero: da pergunta à resposta com fonte</title>
+<desc>Exemplo animado: a pessoa pergunta se dá para cancelar um livro já enviado, a busca encontra os trechos e a resposta cita o documento de onde saiu.</desc>
+<style>
+text{font-family:Geist,system-ui,-apple-system,"Segoe UI",sans-serif;fill:#fafafa}
+.m{font-family:ui-monospace,"Cascadia Mono",Consolas,Menlo,monospace;font-size:19px}
+.n{font-size:20px;font-weight:600;fill:#c4f82a}.b{font-size:27px;font-weight:600}.x{fill:#a1a1aa}
+.a,.c{animation-duration:13s;animation-iteration-count:infinite;animation-timing-function:ease-out}
+.c{animation-timing-function:linear}.w{transform-box:fill-box;transform-origin:right;animation-timing-function:linear}
+@keyframes c0{0%,25.38%{opacity:1}27.69%,97.69%{opacity:0}100%{opacity:1}}
+@keyframes c1{0%,27.69%{opacity:0}30.00%,54.62%{opacity:1}56.92%,100%{opacity:0}}
+@keyframes c2{0%,56.92%{opacity:0}59.23%,97.69%{opacity:1}100.00%,100%{opacity:0}}
+@keyframes w1{0%,2.31%{transform:scaleX(1)}10.00%,99.23%{transform:scaleX(0)}100%{transform:scaleX(1)}}
+@keyframes w2{0%,10.00%{transform:scaleX(1)}16.92%,99.23%{transform:scaleX(0)}100%{transform:scaleX(1)}}
+@keyframes r1{0%,30.77%{opacity:0;transform:translateY(6px)}33.08%,100%{opacity:1;transform:none}}
+@keyframes r2{0%,33.85%{opacity:0;transform:translateY(6px)}36.15%,100%{opacity:1;transform:none}}
+@keyframes r3{0%,36.92%{opacity:0;transform:translateY(6px)}39.23%,100%{opacity:1;transform:none}}
+@keyframes s1{0%,60.00%{opacity:0;transform:translateY(6px)}62.31%,100%{opacity:1;transform:none}}
+@keyframes s2{0%,70.77%{opacity:0;transform:translateY(6px)}73.08%,100%{opacity:1;transform:none}}
+@keyframes esc{0%,42.31%{opacity:0}44.62%,100%{opacity:1}}
+@keyframes apaga{0%,42.31%{opacity:1}44.62%,100%{opacity:.45}}
+@media (prefers-reduced-motion:reduce){.a,.c{animation:none}.c,.w{display:none}.fixo{display:inline}}
+</style>
+<rect width="400" height="250" fill="#09090b"/>
+<g class="c" style="animation-name:c0">
+<text x="24" y="48" class="n">Pergunta</text>
+<text x="24" y="124" class="b">O livro já foi enviado.</text><rect class="a w" style="animation-name:w1" x="20" y="94" width="360" height="42" fill="#09090b"/>
+<text x="24" y="162" class="b">Dá para cancelar?</text><rect class="a w" style="animation-name:w2" x="20" y="136" width="360" height="42" fill="#09090b"/>
+</g>
+<g class="c" style="animation-name:c1">
+<text x="24" y="48" class="n">Busca</text>
+<g class="a" style="animation-name:r1"><rect class="a" style="animation-name:esc" x="24" y="75" width="352" height="44" rx="6" fill="#1d2b0a"/><g><text x="36" y="104" class="m" style="fill:#c4f82a">1</text><text x="62" y="104" class="m">Pedidos › Cancelamento</text></g></g>
+<g class="a" style="animation-name:r2"><g class="a" style="animation-name:apaga"><text x="36" y="156" class="m" style="fill:#c4f82a">2</text><text x="62" y="156" class="m">Catálogo › Livro esgotado</text></g></g>
+<g class="a" style="animation-name:r3"><g class="a" style="animation-name:apaga"><text x="36" y="208" class="m" style="fill:#c4f82a">3</text><text x="62" y="208" class="m">Catálogo › Promoções</text></g></g>
+</g>
+<g class="c fixo" style="animation-name:c2">
+<text x="24" y="48" class="n">Resposta</text>
+<g class="a" style="animation-name:s1"><text x="24" y="98" class="b">Não é possível cancelar</text><text x="24" y="132" class="b">o pedido depois que o</text><text x="24" y="166" class="b">livro já foi enviado. <tspan fill="#c4f82a">[1]</tspan></text></g>
+<g class="a" style="animation-name:s2"><path d="M24 188H376" stroke="#3f3f46"/><text x="24" y="219" class="m x"><tspan fill="#c4f82a">[1]</tspan> Pedidos › Cancelamento</text></g>
+</g>
+</svg>
